@@ -46,6 +46,11 @@ return {
     lsp = {},
   },
   {
+    'glsl_analyzer',
+    for_cat = { 'glsl' },
+    lsp = {},
+  },
+  {
     'neocmake',
     for_cat = { 'C' },
     lsp = {},

@@ -129,6 +129,13 @@ inputs:
     ];
   };
 
+  config.specs.glsl = {
+    data = null;
+    runtimePkgs = with pkgs; [
+      glsl_analyzer
+    ];
+  };
+
   config.specs.bash = {
     data = null;
     runtimePkgs = with pkgs; [
