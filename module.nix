@@ -250,7 +250,6 @@ inputs:
       cmp-cmdline
       luasnip
       friendly-snippets
-      colorful-menu-nvim
       lualine-nvim
       gitsigns-nvim
       which-key-nvim
