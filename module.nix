@@ -6,6 +6,9 @@ inputs:
   pkgs,
   ...
 }:
+let
+  debugpyPython = pkgs.python3.withPackages (pythonPackages: [ pythonPackages.debugpy ]);
+in
 {
   imports = [ wlib.wrapperModules.neovim ];
   # NOTE: see the tips and tricks section or the bottom of this file + flake inputs to understand this value
@@ -148,8 +151,10 @@ inputs:
     runtimePkgs = with pkgs; [
       pyright
       ruff
+      debugpyPython
     ];
   };
+  config.info.debugpyPython = "${debugpyPython}/bin/python3";
 
   config.specs.rust = {
     data = [
