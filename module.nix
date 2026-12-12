@@ -144,7 +144,7 @@ inputs:
   };
 
   config.specs.python = {
-    data = null;
+    data = with pkgs.vimPlugins; [ nvim-dap-python ];
     runtimePkgs = with pkgs; [
       pyright
       ruff
