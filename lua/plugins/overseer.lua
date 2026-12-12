@@ -2,6 +2,30 @@ return {
   {
     'overseer.nvim',
     auto_enable = true,
+
+    keys = {
+      {
+        '<leader>oo',
+        '<cmd>OverseerToggle<cr>',
+        desc = 'Overseer Tasks',
+      },
+      {
+        '<leader>or',
+        '<cmd>OverseerRun<cr>',
+        desc = 'Run Task',
+      },
+      {
+        '<leader>os',
+        '<cmd>OverseerShell<cr>',
+        desc = 'Run Shell Command',
+      },
+      {
+        '<leader>oa',
+        '<cmd>OverseerTaskAction<cr>',
+        desc = 'Task Action',
+      },
+    },
+
     after = function(_)
       local overseer = require('overseer')
 
