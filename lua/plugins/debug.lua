@@ -4,7 +4,7 @@ return {
     auto_enable = true,
     on_plugin = { 'nvim-dap' },
     after = function(_)
-      require('dap-python').setup(nixInfo(nil, 'info', 'debugpyPython'))
+      require('dap-python').setup(vim.g.python3_host_prog)
     end,
   },
   {

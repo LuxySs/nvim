@@ -6,9 +6,6 @@ inputs:
   pkgs,
   ...
 }:
-let
-  debugpyPython = pkgs.python3.withPackages (pythonPackages: [ pythonPackages.debugpy ]);
-in
 {
   imports = [ wlib.wrapperModules.neovim ];
   # NOTE: see the tips and tricks section or the bottom of this file + flake inputs to understand this value
@@ -146,15 +143,17 @@ in
     ];
   };
 
+  config.hosts.python3.nvim-host.enable = config.specs.python.enable;
+  config.hosts.python3.withPackages = lib.mkIf config.specs.python.enable (pythonPackages: [
+    pythonPackages.debugpy
+  ]);
   config.specs.python = {
     data = with pkgs.vimPlugins; [ nvim-dap-python ];
     runtimePkgs = with pkgs; [
       pyright
       ruff
-      debugpyPython
     ];
   };
-  config.info.debugpyPython = "${debugpyPython}/bin/python3";
 
   config.specs.rust = {
     data = [
