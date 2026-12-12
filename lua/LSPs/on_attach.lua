@@ -9,9 +9,11 @@ return function(event)
     vim.keymap.set(mode, keys, func, { buffer = bufnr, desc = desc })
   end
 
-  vim.api.nvim_buf_create_user_command(bufnr, 'Format', function()
-    vim.lsp.buf.format()
-  end, { desc = 'Format current buffer with LSP' })
+  if not vim.api.nvim_buf_get_commands(bufnr, {}).Format then
+    vim.api.nvim_buf_create_user_command(bufnr, 'Format', function()
+      vim.lsp.buf.format()
+    end, { desc = 'Format current buffer with LSP' })
+  end
 
   local client = vim.lsp.get_client_by_id(event.data.client_id)
 

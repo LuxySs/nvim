@@ -9,12 +9,6 @@ return {
       vim.lsp.config(plugin.name, plugin.lsp or {})
       vim.lsp.enable(plugin.name)
     end,
-    -- set up our on_attach function once before the spec loads
-    before = function(_)
-      vim.api.nvim_create_autocmd('LspAttach', {
-        callback = require('LSPs.on_attach'),
-      })
-    end,
   },
   {
     'nixd',

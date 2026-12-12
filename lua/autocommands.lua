@@ -28,3 +28,9 @@ vim.api.nvim_create_autocmd('TermOpen', {
     vim.opt_local.signcolumn = 'no'
   end,
 })
+
+local lsp_group = vim.api.nvim_create_augroup('LspAttachConfig', { clear = true })
+vim.api.nvim_create_autocmd('LspAttach', {
+  group = lsp_group,
+  callback = require('LSPs.on_attach'),
+})
