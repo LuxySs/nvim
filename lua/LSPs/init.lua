@@ -85,11 +85,6 @@ return {
     lsp = {},
   },
   {
-    'jdtls',
-    for_cat = 'java',
-    lsp = {},
-  },
-  {
     'ocamllsp',
     for_cat = 'ocaml',
     lsp = {},
