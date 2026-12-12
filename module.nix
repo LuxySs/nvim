@@ -264,8 +264,6 @@ inputs:
       nvim-dap-ui
       nvim-dap-virtual-text
 
-      nvim-ufo
-
       nvim-highlight-colors
 
       todo-comments-nvim
