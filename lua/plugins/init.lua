@@ -21,7 +21,7 @@ return {
   { import = 'plugins.todo-comments' },
   { import = 'plugins.neogit' },
   { import = 'plugins.vimtex' },
-  { import = 'plugins.dispatch' },
+  { import = 'plugins.overseer' },
   { import = 'plugins.comment' },
   { import = 'plugins.sleuth' },
   { import = 'plugins.icons' },

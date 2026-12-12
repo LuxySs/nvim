@@ -273,7 +273,7 @@ inputs:
       neogit
       diffview-nvim
 
-      vim-dispatch
+      overseer-nvim
 
       comment-nvim
 
