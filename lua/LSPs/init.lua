@@ -42,27 +42,27 @@ return {
   },
   {
     'clangd',
-    for_cat = { 'C' },
+    for_cat = 'C',
     lsp = {},
   },
   {
     'glsl_analyzer',
-    for_cat = { 'glsl' },
+    for_cat = 'glsl',
     lsp = {},
   },
   {
     'neocmake',
-    for_cat = { 'C' },
+    for_cat = 'C',
     lsp = {},
   },
   {
     'texlab',
-    for_cat = { 'latex' },
+    for_cat = 'latex',
     lsp = {},
   },
   {
     'bashls',
-    for_cat = { 'bash' },
+    for_cat = 'bash',
     lsp = {},
   },
   {
