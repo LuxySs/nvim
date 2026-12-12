@@ -242,7 +242,6 @@ inputs:
     # plugins are of type wlib.types.stringable
     data = with pkgs.vimPlugins; [
       vim-sleuth
-      snacks-nvim
       nvim-lspconfig
       blink-pairs
       blink-cmp
