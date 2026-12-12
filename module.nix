@@ -260,6 +260,7 @@ inputs:
       vim-tmux-navigator
       nvim-web-devicons
       oil-nvim
+      fzf-lua
 
       nvim-dap
       nvim-dap-ui

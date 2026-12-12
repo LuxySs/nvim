@@ -11,6 +11,7 @@ return {
   { import = 'plugins.pairs' },
   { import = 'plugins.mini' },
   { import = 'plugins.tmux-navigator' },
+  { import = 'plugins.fzf' },
   { import = 'plugins.oil' },
   { import = 'plugins.debug' },
   { import = 'plugins.markview' },
