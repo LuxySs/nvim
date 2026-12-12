@@ -49,6 +49,7 @@ vim.opt.listchars = {
   tab = '» ',
   trail = '·',
   nbsp = '␣',
+  leadmultispace = '│   ',
 }
 
 -- Substitution preview
