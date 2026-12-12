@@ -1,16 +1,5 @@
 return {
   {
-    'cmp-cmdline',
-    auto_enable = true,
-    on_plugin = { 'blink.cmp' },
-    load = nixInfo.lze.loaders.with_after,
-  },
-  {
-    'blink.compat',
-    auto_enable = true,
-    dep_of = { 'cmp-cmdline' },
-  },
-  {
     'friendly-snippets',
     auto_enable = true,
     on_plugin = { 'luasnip' },
@@ -29,8 +18,6 @@ return {
     event = 'DeferredUIEnter',
     after = function(_)
       require('blink.cmp').setup({
-        -- 'default' (recommended) for mappings similar to built-in completions (C-y to accept)
-        -- See :h blink-cmp-config-keymap for configuring keymaps
         keymap = {
           preset = 'default',
           ['<C-l>'] = { 'snippet_forward', 'fallback' },
@@ -40,7 +27,6 @@ return {
         snippets = { preset = 'luasnip' },
 
         cmdline = {
-          enabled = true,
           completion = {
             menu = {
               auto_show = true,
@@ -54,25 +40,27 @@ return {
             end
             -- Commands
             if type == ':' or type == '@' then
-              return { 'cmdline', 'cmp_cmdline' }
+              return { 'cmdline' }
             end
             return {}
           end,
         },
+
         fuzzy = {
           sorts = {
             'exact',
-            -- defaults
             'score',
             'sort_text',
           },
         },
+
         signature = {
           enabled = true,
           window = {
             show_documentation = true,
           },
         },
+
         completion = {
           menu = {
             draw = {
@@ -83,6 +71,7 @@ return {
             auto_show = true,
           },
         },
+
         sources = {
           default = { 'lsp', 'path', 'snippets', 'buffer', 'omni' },
           providers = {
@@ -91,14 +80,6 @@ return {
             },
             lsp = {
               score_offset = 40,
-            },
-            cmp_cmdline = {
-              name = 'cmp_cmdline',
-              module = 'blink.compat.source',
-              score_offset = -100,
-              opts = {
-                cmp_name = 'cmdline',
-              },
             },
           },
         },

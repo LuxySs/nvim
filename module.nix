@@ -245,8 +245,6 @@ inputs:
       nvim-lspconfig
       blink-pairs
       blink-cmp
-      blink-compat
-      cmp-cmdline
       luasnip
       friendly-snippets
       lualine-nvim
