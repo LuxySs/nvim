@@ -9,7 +9,6 @@ return {
   { import = 'plugins.format' },
   { import = 'plugins.gitsigns' },
   { import = 'plugins.lualine' },
-  { import = 'plugins.fidget' },
   { import = 'plugins.pairs' },
   { import = 'plugins.mini' },
   { import = 'plugins.tmux-navigator' },

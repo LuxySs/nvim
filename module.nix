@@ -253,7 +253,6 @@ inputs:
       lualine-nvim
       gitsigns-nvim
       which-key-nvim
-      fidget-nvim
       nvim-lint
       conform-nvim
       nvim-treesitter-textobjects
