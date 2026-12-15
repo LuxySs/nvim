@@ -68,6 +68,8 @@ return {
 
   after = function()
     require('fzf-lua').setup({
+      ui_select = {},
+
       keymap = {
         fzf = {
           true,
