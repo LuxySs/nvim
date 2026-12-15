@@ -74,14 +74,6 @@ return {
 
         sources = {
           default = { 'lsp', 'path', 'snippets', 'buffer', 'omni' },
-          providers = {
-            path = {
-              score_offset = 50,
-            },
-            lsp = {
-              score_offset = 40,
-            },
-          },
         },
       })
     end,
